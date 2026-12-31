@@ -1,11 +1,13 @@
 {
- "code": 2,
- "name": "1.0.1",
+ "code": 3,
+ "name": "1.1",
  "apk": "Orvane.apk",
- "size": 8543947,
- "sha256": "f963832353927f7652be7592b6e304e671c3b34e39b1385dbec41ddbfa436a95",
+ "size": 10535885,
+ "sha256": "3ccfbae6f784ebd88c5dad90f04bf2fdb8d2a32ef32ba14e91908e926d1c1da6",
  "notes": [
-  "Pop-up boxes now sit on top of the map.",
-  "A new screen says \"Driver\" until you type your own name."
+  "Much lighter: themes are ready pictures now, and only the car is 3D.",
+  "The theme can no longer turn black on weak screens.",
+  "The bottom bar answers as soon as you touch it.",
+  "Nothing is drawn while nothing moves, so the rest of the screen stays quick."
  ]
 }
