@@ -1,10 +1,11 @@
 {
- "code": 1,
- "name": "1.0",
+ "code": 2,
+ "name": "1.0.1",
  "apk": "Orvane.apk",
- "size": 8543957,
- "sha256": "35f2ed505bc064fc8e0f2286fad96c77c0a9daf154892f97cd7d44d64d8a76d8",
+ "size": 8543947,
+ "sha256": "f963832353927f7652be7592b6e304e671c3b34e39b1385dbec41ddbfa436a95",
  "notes": [
-  "First version"
+  "Pop-up boxes now sit on top of the map.",
+  "A new screen says \"Driver\" until you type your own name."
  ]
 }
