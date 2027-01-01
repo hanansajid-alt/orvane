@@ -1,14 +1,14 @@
 {
- "code": 9,
- "name": "1.6",
+ "code": 10,
+ "name": "1.7",
  "apk": "Orvane-Lite.apk",
- "size": 32148226,
- "sha256": "9816ff7186b63416cc8e8092e724d99e589661fcee1de8704c77d0afb3ef27c1",
+ "size": 32159571,
+ "sha256": "16d93665ab22bc59a0d5c0b364d6cbebce384d668698adb4f9a4c0f2ba424a96",
  "notes": [
-  "\"Hey Orvane\" now answers out loud: \"Hello Hannan sir\", then \"Opening Bluetooth\"",
-  "Teach it your voice: say \"Hey Orvane\" four times and it knows how you say it",
-  "It waits only for its name now, and understands words only after that",
-  "Music goes down while it listens",
-  "New: \"Lahore ki location lagao\", open any app by its name, next prayer, shuffle, Bluetooth on and off, Wi-Fi"
+  "Much lighter: once it knows your voice, waiting for \"Hey Orvane\" needs almost no power, and it no longer switches itself off",
+  "Teach it your commands: say each one twice in your own words, in any language. Taught commands are answered at once",
+  "It understands a Pakistani accent better, and chooses only from things it can do",
+  "Not understood twice? Press what you meant, and it remembers",
+  "Directions on the home screen map: \"get directions to home\", \"get directions to Lahore\", with the turns spoken"
  ]
 }
