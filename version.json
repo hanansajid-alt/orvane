@@ -1,14 +1,14 @@
 {
- "code": 8,
- "name": "1.5.1",
+ "code": 9,
+ "name": "1.6",
  "apk": "Orvane.apk",
- "size": 34642119,
- "sha256": "f1df8426eeef32f9a688beb55d9793dacca406ce5e5525fc461f30127d210653",
+ "size": 34653599,
+ "sha256": "fee94c7ed2ec65604d7933225728514cd4dcb9ccac81b02338fa60ab9f662178",
  "notes": [
-  "\"Naqsha kholo\" is understood in more voices.",
-  "Say \"Hey Orvane\" and a command, without touching the screen and without internet.",
-  "It understands English and Urdu: \"open Bluetooth\", \"naqsha kholo\", \"agla gaana lagao\", \"Lahore chalo\".",
-  "It listens only while Orvane is on the screen. Nothing is saved or sent.",
-  "Switch it on or off in Settings, Hey Orvane."
+  "\"Hey Orvane\" now answers out loud: \"Hello Hannan sir\", then \"Opening Bluetooth\"",
+  "Teach it your voice: say \"Hey Orvane\" four times and it knows how you say it",
+  "It waits only for its name now, and understands words only after that",
+  "Music goes down while it listens",
+  "New: \"Lahore ki location lagao\", open any app by its name, next prayer, shuffle, Bluetooth on and off, Wi-Fi"
  ]
 }
