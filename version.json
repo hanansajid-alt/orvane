@@ -1,16 +1,13 @@
 {
- "code": 5,
- "name": "1.3",
+ "code": 6,
+ "name": "1.4",
  "apk": "Orvane.apk",
- "size": 11257391,
- "sha256": "b806ede61e7de5d1238d8279d2d05257ed9e68cd29936d980061f1ab26c55a87",
+ "size": 11260336,
+ "sha256": "099d905b0b8e86804d9f472a71f01b398535a3ee8358bffee11a10a867f10189",
  "notes": [
-  "Bluetooth page in your theme: switch it on, pair your phone, see the song, or open the unit's own Bluetooth app with one press.",
-  "USB music plays inside Orvane. It finds the songs by itself, with search, artwork and steering wheel buttons.",
-  "Equalizer with eight ready settings, your own sliders and bass boost.",
-  "Radio and your music apps are one press away, on Home and on Music.",
-  "The clock follows your location, so a screen set to the wrong time zone shows the right time.",
-  "Two versions: Lite with ready pictures for most screens, and Full with moving scenery for strong ones.",
-  "A button to go back to the unit's old home screen, in Settings, Connections."
+  "A real media player for USB: folders and songs on the left, a large player on the right.",
+  "A turning disc that shows the song's own picture.",
+  "Large previous, play and next buttons, a line to move inside the song, shuffle and repeat.",
+  "The same player on the Bluetooth and Music pages."
  ]
 }
