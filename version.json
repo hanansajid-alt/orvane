@@ -1,13 +1,13 @@
 {
- "code": 6,
- "name": "1.4",
+ "code": 7,
+ "name": "1.5",
  "apk": "Orvane.apk",
- "size": 11260336,
- "sha256": "099d905b0b8e86804d9f472a71f01b398535a3ee8358bffee11a10a867f10189",
+ "size": 34642100,
+ "sha256": "1a6b3aff8fb67defdd26f47527e29bae321b21e888d03ff5fe70f7c31caf5113",
  "notes": [
-  "A real media player for USB: folders and songs on the left, a large player on the right.",
-  "A turning disc that shows the song's own picture.",
-  "Large previous, play and next buttons, a line to move inside the song, shuffle and repeat.",
-  "The same player on the Bluetooth and Music pages."
+  "Say \"Hey Orvane\" and a command, without touching the screen and without internet.",
+  "It understands English and Urdu: \"open Bluetooth\", \"naqsha kholo\", \"agla gaana lagao\", \"Lahore chalo\".",
+  "It listens only while Orvane is on the screen. Nothing is saved or sent.",
+  "Switch it on or off in Settings, Hey Orvane."
  ]
 }
