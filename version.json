@@ -1,13 +1,13 @@
 {
- "code": 3,
- "name": "1.1",
+ "code": 4,
+ "name": "1.2",
  "apk": "Orvane.apk",
- "size": 10535885,
- "sha256": "3ccfbae6f784ebd88c5dad90f04bf2fdb8d2a32ef32ba14e91908e926d1c1da6",
+ "size": 10540865,
+ "sha256": "fd1c9cc7e285804e69603765a40f3f084093c8bfea7f2ccc5b9a7b22f81f012f",
  "notes": [
-  "Much lighter: themes are ready pictures now, and only the car is 3D.",
-  "The theme can no longer turn black on weak screens.",
-  "The bottom bar answers as soon as you touch it.",
-  "Nothing is drawn while nothing moves, so the rest of the screen stays quick."
+  "New Lite version: a clean sky in your theme's colours, the lightest for the screen. Pick it in Settings, Software update, Change version.",
+  "Bluetooth is on the home screen and in the bottom bar, and shows when it is on or connected.",
+  "Music from USB plays again, with a clear button to choose songs.",
+  "Engine and Trips moved into Settings, so the home screen stays clear."
  ]
 }
